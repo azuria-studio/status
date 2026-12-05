@@ -1,0 +1,65 @@
+# Whether Madori's backups are still being made: fails when the newest complete backup in the backups' bucket, the one
+# with its marker (<name>.done, written once it's all there), is more than 26 hours old, from a backup that failed or a
+# server or backup service that's down. GitHub emails a failed scheduled run to whoever last changed its schedule.
+# How Madori makes its backups and where this fits:
+# https://github.com/azuria-studio/madori/blob/main/docs/production.md#uptime-and-the-status-page
+#
+# It reads the bucket with a key of its own that can list it and nothing more, set as these repository secrets and
+# variables, the same as the server's BACKUP_S3_* in Madori's compose.prod.yaml:
+#   secrets    BACKUP_S3_BUCKET, BACKUP_S3_KEY, BACKUP_S3_SECRET
+#   variables  BACKUP_S3_ENDPOINT, for a bucket that isn't AWS's; BACKUP_S3_REGION (us-east-1); BACKUP_S3_PREFIX (madori)
+# Until BACKUP_S3_BUCKET is set, it checks nothing and says so.
+#
+# This file isn't Upptime's, which its template updates leave alone.
+name: Backup check
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    name: Check the newest backup
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.BACKUP_S3_KEY }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.BACKUP_S3_SECRET }}
+      AWS_DEFAULT_REGION: ${{ vars.BACKUP_S3_REGION || 'us-east-1' }}
+      BUCKET: ${{ secrets.BACKUP_S3_BUCKET }}
+      ENDPOINT: ${{ vars.BACKUP_S3_ENDPOINT }}
+      PREFIX: ${{ vars.BACKUP_S3_PREFIX || 'madori' }}
+      MAX_AGE_HOURS: 26
+    steps:
+      - name: Fail if the newest complete backup is over 26 hours old
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$BUCKET" ]; then
+            echo "::notice::BACKUP_S3_BUCKET isn't set, so no backup was checked"
+            exit 0
+          fi
+          endpoint=()
+          if [ -n "$ENDPOINT" ]; then
+            endpoint=(--endpoint-url "$ENDPOINT")
+          fi
+          # Each marker's time in the bucket and its name, newest last
+          listed=$(aws s3api list-objects-v2 "${endpoint[@]}" --bucket "$BUCKET" --prefix "$PREFIX/" \
+            --query "Contents[?ends_with(Key, '.done')].[LastModified, Key]" --output text)
+          markers=$(printf '%s\n' "$listed" | grep -v -e '^None$' -e '^$' | sort || true)
+          if [ -z "$markers" ]; then
+            echo "::error::No complete backup in the bucket under $PREFIX/"
+            exit 1
+          fi
+          newest=$(printf '%s\n' "$markers" | tail -n 1)
+          when=$(printf '%s' "$newest" | cut -f 1)
+          name=$(printf '%s' "$newest" | cut -f 2)
+          age=$(( ($(date -u +%s) - $(date -u -d "$when" +%s)) / 3600 ))
+          if [ "$age" -ge "$MAX_AGE_HOURS" ]; then
+            echo "::error::The newest complete backup, $name, is $age hours old (from $when): no backup has worked for over $MAX_AGE_HOURS hours"
+            exit 1
+          fi
+          echo "The newest complete backup, $name, is $age hours old (from $when)"
