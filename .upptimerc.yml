@@ -27,7 +27,8 @@ sites:
     expectedStatusCodes:
       - 200
 
-# Who's assigned an outage's issue, and so gets GitHub's email and mobile push for it
+# Who's assigned an outage's issue. GitHub sends them nothing for it, as Upptime acts with the owner's token:
+# the alert is Upptime's own email through Resend (the NOTIFICATION_EMAIL_* secrets)
 assignees:
   - roboparker
 
