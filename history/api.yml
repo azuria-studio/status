@@ -1,7 +1,7 @@
 url: https://madori.app/api
-status: up
-code: 200
-responseTime: 161
-lastUpdated: 2026-12-23T23:09:24.903Z
+status: down
+code: 503
+responseTime: 103
+lastUpdated: 2026-12-24T20:50:56.176Z
 startTime: 2026-12-10T23:43:32.146Z
 generator: Upptime <https://github.com/upptime/upptime>
