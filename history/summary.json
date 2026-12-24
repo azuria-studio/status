@@ -4,53 +4,59 @@
     "url": "https://madori.app/health",
     "icon": "https://icons.duckduckgo.com/ip3/madori.app.ico",
     "slug": "madori",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 310,
-    "timeDay": 460,
-    "timeWeek": 334,
-    "timeMonth": 310,
-    "timeYear": 310,
-    "dailyMinutesDown": {}
+    "time": 300,
+    "timeDay": 282,
+    "timeWeek": 305,
+    "timeMonth": 300,
+    "timeYear": 300,
+    "dailyMinutesDown": {
+      "2026-12-24": 1
+    }
   },
   {
     "name": "Signing in",
     "url": "https://madori.app/login",
     "icon": "https://icons.duckduckgo.com/ip3/madori.app.ico",
     "slug": "signing-in",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 276,
-    "timeDay": 338,
-    "timeWeek": 305,
-    "timeMonth": 276,
-    "timeYear": 276,
-    "dailyMinutesDown": {}
+    "time": 268,
+    "timeDay": 220,
+    "timeWeek": 279,
+    "timeMonth": 268,
+    "timeYear": 268,
+    "dailyMinutesDown": {
+      "2026-12-24": 0
+    }
   },
   {
     "name": "API",
     "url": "https://madori.app/api",
     "icon": "https://icons.duckduckgo.com/ip3/madori.app.ico",
     "slug": "api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 213,
-    "timeDay": 161,
-    "timeWeek": 168,
-    "timeMonth": 213,
-    "timeYear": 213,
-    "dailyMinutesDown": {}
+    "time": 208,
+    "timeDay": 132,
+    "timeWeek": 160,
+    "timeMonth": 208,
+    "timeYear": 208,
+    "dailyMinutesDown": {
+      "2026-12-24": 0
+    }
   }
 ]
