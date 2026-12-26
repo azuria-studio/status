@@ -6,8 +6,8 @@
     "slug": "madori",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 311,
@@ -15,42 +15,46 @@
     "timeWeek": 323,
     "timeMonth": 311,
     "timeYear": 311,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-26": 1
+    }
   },
   {
     "name": "Signing in",
     "url": "https://madori.app/login",
     "icon": "https://icons.duckduckgo.com/ip3/madori.app.ico",
     "slug": "signing-in",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 268,
-    "timeDay": 321,
-    "timeWeek": 255,
-    "timeMonth": 268,
-    "timeYear": 268,
-    "dailyMinutesDown": {}
+    "time": 261,
+    "timeDay": 195,
+    "timeWeek": 236,
+    "timeMonth": 261,
+    "timeYear": 261,
+    "dailyMinutesDown": {
+      "2026-12-26": 0
+    }
   },
   {
     "name": "API",
     "url": "https://madori.app/api",
     "icon": "https://icons.duckduckgo.com/ip3/madori.app.ico",
     "slug": "api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 207,
-    "timeDay": 335,
-    "timeWeek": 147,
-    "timeMonth": 207,
-    "timeYear": 207,
+    "time": 201,
+    "timeDay": 195,
+    "timeWeek": 137,
+    "timeMonth": 201,
+    "timeYear": 201,
     "dailyMinutesDown": {}
   }
 ]
