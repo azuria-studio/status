@@ -5,19 +5,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/madori.app.ico",
     "slug": "madori",
     "status": "up",
-    "uptime": "99.97%",
-    "uptimeDay": "99.59%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "99.97%",
-    "time": 296,
-    "timeDay": 258,
-    "timeWeek": 287,
-    "timeMonth": 296,
-    "timeYear": 296,
-    "dailyMinutesDown": {
-      "2026-12-26": 6
-    }
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 299,
+    "timeDay": 241,
+    "timeWeek": 286,
+    "timeMonth": 299,
+    "timeYear": 299,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Signing in",
@@ -25,19 +23,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/madori.app.ico",
     "slug": "signing-in",
     "status": "up",
-    "uptime": "99.98%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.98%",
-    "time": 254,
-    "timeDay": 196,
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 260,
+    "timeDay": 220,
     "timeWeek": 227,
-    "timeMonth": 254,
-    "timeYear": 254,
-    "dailyMinutesDown": {
-      "2026-12-26": 6
-    }
+    "timeMonth": 260,
+    "timeYear": 260,
+    "dailyMinutesDown": {}
   },
   {
     "name": "API",
@@ -45,18 +41,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/madori.app.ico",
     "slug": "api",
     "status": "up",
-    "uptime": "99.98%",
-    "uptimeDay": "99.62%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.98%",
-    "time": 210,
-    "timeDay": 249,
-    "timeWeek": 171,
-    "timeMonth": 210,
-    "timeYear": 210,
-    "dailyMinutesDown": {
-      "2026-12-26": 5
-    }
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 207,
+    "timeDay": 208,
+    "timeWeek": 172,
+    "timeMonth": 207,
+    "timeYear": 207,
+    "dailyMinutesDown": {}
   }
 ]
