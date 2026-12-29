@@ -1,7 +1,7 @@
 url: https://madori.app/health
-status: down
-code: 503
-responseTime: 178
-lastUpdated: 2026-12-29T17:21:47.255Z
+status: up
+code: 200
+responseTime: 477
+lastUpdated: 2026-12-29T17:28:05.538Z
 startTime: 2026-12-10T23:43:30.776Z
 generator: Upptime <https://github.com/upptime/upptime>
