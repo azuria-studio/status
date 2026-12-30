@@ -2,7 +2,7 @@
 # with its marker (<name>.done, written once it's all there), is more than 26 hours old, from a backup that failed or a
 # server or backup service that's down. GitHub emails a failed scheduled run to whoever last changed its schedule.
 # How Madori makes its backups and where this fits:
-# https://github.com/azuria-studio/madori/blob/main/docs/production.md#uptime-and-the-status-page
+# https://github.com/switchjaw/madori/blob/main/docs/production.md#uptime-and-the-status-page
 #
 # It reads the bucket with a key of its own that can list it and nothing more, set as these repository secrets and
 # variables, the same as the server's BACKUP_S3_* in Madori's compose.prod.yaml:

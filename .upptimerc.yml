@@ -1,7 +1,7 @@
 # Madori's uptime checks and its status page, status.madori.app. How Madori uses them:
-# https://github.com/azuria-studio/madori/blob/main/docs/production.md#uptime-and-the-status-page
+# https://github.com/switchjaw/madori/blob/main/docs/production.md#uptime-and-the-status-page
 # Upptime's options: https://upptime.js.org/docs/configuration
-owner: azuria-studio
+owner: switchjaw
 repo: status
 
 # Checked every 5 minutes. Each check that fails opens an issue here, assigned below, and closes it once the
